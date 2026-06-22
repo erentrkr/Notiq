@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "172066114169",
+    "project_id": "notiq-95f38",
+    "storage_bucket": "notiq-95f38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172066114169:android:bffafc4f9f592d0652e2a8",
+        "android_client_info": {
+          "package_name": "com.notiq.notiq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDld5o3K-QZc_x8aoC73A7Y_ksaQfvGEuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
